@@ -1,0 +1,35 @@
+# Core dependencies
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+python-dotenv==1.0.0
+
+# MCP Server (CodeGlide)
+mcp==0.1.0
+codeglide==0.1.0
+
+# Weaviate Vector Database
+weaviate-client==4.4.4
+langchain==0.1.5
+langchain-openai==0.0.5
+openai==1.10.0
+
+# Scalekit Authentication
+scalekit-sdk==0.2.0
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Vapi Voice AI
+vapi-python==0.1.0
+pyaudio==0.2.13
+websockets==12.0
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.3
+scikit-learn==1.4.0
+
+# Utilities
+python-multipart==0.0.6
+aiofiles==23.2.1
+httpx==0.26.0
